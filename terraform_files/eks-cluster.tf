@@ -17,8 +17,8 @@ module "eks" {
   vpc_id = module.vpc.vpc_id
 
   eks_managed_node_group_defaults = {
-    ami_type               = "AL2_x86_64"
-    instance_types         = ["t3.medium"]
+    ami_type               = "AL2023_x86_64_STANDARD"
+    instance_types         = ["c7i-flex.large"]
     vpc_security_group_ids = [aws_security_group.all_worker_mgmt.id]
   }
 
